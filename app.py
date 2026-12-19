@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 # 設定網頁基本資訊與中文字型
 st.set_page_config(page_title="AI 市場氣象台理財機器人", page_icon="🤖", layout="wide")
-plt.rcParams['font.sans-serif'] = ['Microsoft JhengHei']
+plt.rcParams['font.sans-serif'] = ['Noto Sans CJK TC', 'Noto Sans CJK JP', 'Microsoft JhengHei']
 plt.rcParams['axes.unicode_minus'] = False
 
 # ==========================================
